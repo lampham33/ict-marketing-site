@@ -15,3 +15,5 @@
 - **Primary Outcome Metric:** Binary click-through intent (`Yes` = 1, `No` = 0).
 - **Sample Size & Target Completion:** 100 total trials (50 Version A, 50 Version B), completed on December 1, 2026.
 - **Evaluation Criteria:** Compare the `Yes` conversion rate of Version B against Version A using a two-proportion z-test (alpha = 0.05). A statistically significant lift in Version B (`p < 0.05`) supports rolling out Version B; otherwise, retain Version A and report the flat or inconclusive result.
+
+Addendum, December 1, 2026 1:00pm. The plan above had unfilled details. The test as run used: model claude-sonnet-4-6, temperature 1.0; 140 trials with random assignment from a seeded generator (seed 2026), giving 60 A and 80 B; the prompt in run_ab_test.py; and the outcome "would you bookmark this site and come back to it" (yes = 1, no = 0). Comparison: Fisher's exact test.
